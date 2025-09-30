@@ -1,6 +1,7 @@
 import Navbar from "../components/Navbar";
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import Skills from "../components/Skills"
 
 export default function About() {
   const [page, setPage] = useState("home");
@@ -20,7 +21,9 @@ export default function About() {
           <p className = "mt-0.5 flex text-pink-700 text-xl ml-0.5">she/her</p>
           <p className = "text-gray-700 mt-8 text-2xl">I'm currently in my second-year at the Honors College of Rutgers University where I'm double majoring in Computer Science and Mathematics. I love to learn and explore new ideas, whether in tech, math, or beyond. </p>
           </div>
+          <Skills />
           </div>
+  
           <Navbar setPage={setPage} />
 
     </div>    
